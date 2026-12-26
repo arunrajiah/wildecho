@@ -54,5 +54,14 @@
     "typecheck": "tsc --noEmit"
   },
   "private": true,
-  "packageManager": "pnpm@10.17.1"
+  "packageManager": "pnpm@10.17.1",
+  "pnpm": {
+    "overrides": {
+      "semver@>=6.0.0 <6.3.2": "^6.3.2",
+      "semver@>=7.0.0 <7.8.6": "^7.8.6",
+      "glob@>=13.0.5 <14.0.6": "^14.0.6",
+      "@expo/fingerprint>minimatch": "^11.0.8",
+      "@typescript-eslint/typescript-estree>minimatch": "^11.0.8"
+    }
+  }
 }
